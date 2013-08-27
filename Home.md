@@ -1,8 +1,8 @@
 ## General
 
-* [[Project Structure]]
+* [[Project structure]]
 * [[The anatomy of a Muffin app]]
-* [[Comparison to Other Tools]]
+* [[Comparison to other tools]]
 
 ## Build Process
 
