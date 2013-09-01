@@ -1,3 +1,4 @@
+The following is a list of companies and projects using Muffin in production.
 
 ## Companies
 
