@@ -16,4 +16,4 @@
 
 ## Examples
 
-* Use Muffin to build a static site: [muffin.io](https://github.com/muffin/website) website
+* Use Muffin to build a static site: [muffin.io source code](https://github.com/muffin/website)
